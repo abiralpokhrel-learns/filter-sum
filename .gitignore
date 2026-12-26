@@ -4,9 +4,3 @@ tb/*.vcd
 tb/__pycache__/
 *.fst
 build/
-
-
-
-
-
-
